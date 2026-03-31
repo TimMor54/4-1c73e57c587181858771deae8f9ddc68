@@ -1,0 +1,711 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Всемирное наследие ЮНЕСКО в РФ (4)</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+	border-collapse: collapse;
+}
+
+table {
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="1c73e57c-5871-8185-8771-deae8f9ddc68" class="page sans"><header><div class="page-header-icon undefined"><img class="icon" src="landscape_(1).svg"/></div><h1 class="page-title" dir="auto">Всемирное наследие ЮНЕСКО в РФ (4)</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8111-bc7e-f32b995ac7c9" class="">ЮНЕСКО - специализированное учреждение ООН по вопросам образования, науки и культуры. </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8167-907f-c60d960b0f9b" class="">Объекты всемирного наследия - природные или культурные достопримечательности, нуждающиеся в охране и популяризации ввиду своей особой культурной, исторической или экологической значимости.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8149-8453-f4e5dda1bc32" class="">По состоянию на 2024 год в списке Всемирного наследия ЮНЕСКО 1223 объекта.<br/>Из них:</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8185-ab63-d76c16c5b381" class="bulleted-list"><li style="list-style-type:disc">952 культурных</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-815c-a5b7-fe42f1dde852" class="bulleted-list"><li style="list-style-type:disc">231 природный</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f8-b486-f528c7f8af03" class="bulleted-list"><li style="list-style-type:disc">40 смешанных</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-813e-ac4a-dfe9e7a211ff"/></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f6-bc96-fb93dc69beaa" class="">В России по состоянию на 2024 год в список всемирного наследия ЮНЕСКО включены 32 объекта (21 культурный и 11 природных). Также 1 объект культурного наследия расположен в Крыму.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8199-8029-e426318193c8" class="">В РФ по количеству объектов всемирного наследия ЮНЕСКО:</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81e3-bd1c-e3a36e1f814b" class="bulleted-list"><li style="list-style-type:disc">Среди субъектов лидируют Татарстан (4), Москва (3) и Карелия (2)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8145-82e4-d197cf565743" class="bulleted-list"><li style="list-style-type:disc">Среди федеральных округов - Северо-Западный (11), Центральный (6) и Дальневосточный (6). В Уральском ФО объектов наследия ЮНЕСКО нет.</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-815e-9c8a-cf494f47d51e" class="">Также есть обширный список объектов, являющихся кандидатами на включение в список.</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-8158-a134-f53808967104" class="">Объекты природного наследия ЮНЕСКО в РФ</h2></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8155-bc1a-fb1898594e6a" class="numbered-list" start="1"><li><strong><span style="border-bottom:0.05em solid">Девственные леса Коми</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81a0-abce-cf942ba425b2" class="bulleted-list"><li style="list-style-type:disc">Располагается на территории Печоро-Илычского заповедника и нац.парка “Югыд-Ва”</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81df-912a-e5d0052e62e5" class="bulleted-list"><li style="list-style-type:disc">Один из самых крупных нетронутых массивов северной тайги в мире</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-815f-8d62-e9a321b2b982" class="bulleted-list"><li style="list-style-type:disc">Именно они стали первым объектом на территории РФ, включенным в список природного наследия ЮНЕСКО (это произошло в 1995 году)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-813d-a520-ef9451cb2006" class="bulleted-list"><li style="list-style-type:disc">Именно здесь находятся каменные столбы Маньпупунёр (официально считающиеся одним из семи чудес России)<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-815a-8fd0-e08268ff9d2d" class="image"><a href="image.png"><img style="width:480.0000305175781px" src="image.png"/></a><figcaption>Каменные столбы на плато Маньпупунёр (на языке манси - “малая гора идолов”)</figcaption></figure></div></li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-816b-b84f-feec8543c4e3"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8110-aba8-d4bbc77732aa" class="numbered-list" start="2"><li><strong><span style="border-bottom:0.05em solid">Озеро Байкал</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f0-9b3a-c44c93fec4e6" class="bulleted-list"><li style="list-style-type:disc">Самое глубокий и древний пресноводный водоем в мире.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81cf-a41c-f5f0b04eafec" class="bulleted-list"><li style="list-style-type:disc">В озере содержится около 20% мировых запасов пресной воды</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81d1-9c34-f19aa097f645" class="bulleted-list"><li style="list-style-type:disc">Байкал - дом для множества эндемичных видов. Всего в его водах и вокруг обитает более 2600 видов растений и животных, и около двух третей из них невозможно найти нигде больше. <strong>Байкальская нерпа</strong>, единственный в мире пресноводный тюлень.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8146-a289-c060f14516ec"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8125-bab8-d7d3bffdacef" class="numbered-list" start="3"><li><strong><span style="border-bottom:0.05em solid">Вулканы Камчатки</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81df-ba5c-e29290ee3f52" class="bulleted-list"><li style="list-style-type:disc">На территории полуострова Камчатка расположено более 300 вулканов, из которых 29 — активные.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810f-90c8-c230063fc5ff" class="bulleted-list"><li style="list-style-type:disc">Здесь находится Ключевская сопка — крупнейший действующий вулкан Евразии, высота которого составляет 4750 метров.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8154-b522-cf14608c2b7b" class="bulleted-list"><li style="list-style-type:disc">Камчатка славится Долиной гейзеров — одной из крупнейших гейзерных систем мира, где сосредоточено более 20 крупных гейзеров и множество горячих источников.</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81a6-bc98-dc5ac86849a8" class="image"><a href="image%201.png"><img style="width:480px" src="image%201.png"/></a><figcaption>Долина Гейзеров</figcaption></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8119-9d65-d080a28a0244"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8171-9078-fb9455f4cfc3" class="numbered-list" start="4"><li><strong><span style="border-bottom:0.05em solid">Золотые горы Алтая</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-816e-8cf1-c6b98ec9b4ef" class="bulleted-list"><li style="list-style-type:disc">Расположены в Южной Сибири (Республика Алтай), включают три охраняемых территории: Алтайский заповедник, Катунский заповедник и плато Укок.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810f-b16d-d33f31c2e060" class="bulleted-list"><li style="list-style-type:disc">На территории находится гора Белуха, самая высокая точка Сибири, с высотой 4506 метров.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-812e-842d-db8f1c3a682d" class="bulleted-list"><li style="list-style-type:disc">Здесь берет начало река Катунь, считающаяся священной у алтайцев.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8106-81ae-d90a1a59f0ee" class="bulleted-list"><li style="list-style-type:disc">Область славится своим биоразнообразием: она является домом для снежного барса, аргали, алтайского улара и множества редких растений.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-811b-995d-d3bc69d9cb21"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8142-b1de-c2b592dd7a66" class="numbered-list" start="5"><li><strong><span style="border-bottom:0.05em solid">Западный Кавказ</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ce-bd51-de4d3ede612b" class="bulleted-list"><li style="list-style-type:disc">Включает горные массивы Главного Кавказского хребта и охраняемые территории, такие как Кавказский биосферный заповедник.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81fc-9c1d-f47bcdc4f367" class="bulleted-list"><li style="list-style-type:disc">Регион является одним из немногих в Европе, где сохранились нетронутые горные экосистемы с уникальным биоразнообразием.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810b-b2ec-fa53a6f55e8c" class="bulleted-list"><li style="list-style-type:disc">Символом западного Кавказа считается кавказский тур - крупное парнокопытное, занесенное в международную Красную Книгу.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8123-865c-caf6470279b5" class="image"><a href="image%202.png"><img style="width:528px" src="image%202.png"/></a><figcaption>Рододендрон кавказский - также один из главных символов западного Кавказа</figcaption></figure></div></li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-81e9-9213-ea49d80bfd21"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81c5-948e-fe67a82ca302" class="numbered-list" start="6"><li><strong><span style="border-bottom:0.05em solid">Центральный Сихотэ-Алинь (Приморский край)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81a5-8e25-e5bac310dae1" class="bulleted-list"><li style="list-style-type:disc">Место обитания Амурского тигра (самая северная популяция тигров в мире)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8114-b599-dc2a2559e3f9" class="bulleted-list"><li style="list-style-type:disc">Также здесь живет Дальневосточный леопард - одна из самых редких кошек мира</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-818c-8618-f4503565cc58" class="bulleted-list"><li style="list-style-type:disc">Уникальная природа - здесь встречаются виды флоры и фауны, характерные как для субтропических экосистем, так и для экосистем умеренного пояса.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8189-808c-c8fcb41f910c" class="image"><a href="image%203.png"><img style="width:432px" src="image%203.png"/></a><figcaption>Дальневосточный леопард (”селфи” на фотоловушку)</figcaption></figure></div></li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-813d-8561-f33f861ce72c"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-812a-9949-d31931290e3a" class="numbered-list" start="7"><li><strong><span style="border-bottom:0.05em solid">Убсунурская котловина (Тыва, совместно с Монголией)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8138-831e-c4446491895a" class="bulleted-list"><li style="list-style-type:disc">Представляет собой уникальную систему замкнутых бессточных бассейнов (Основной - бассейн озера Убсу-Нуур, расположенного преимущественно на территории Монголии).</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810b-9020-f424d2bbf810" class="bulleted-list"><li style="list-style-type:disc">Уникальна своим биоклиматическим разнообразием: на сравнительно небольшой территории представлены пустыни, степи, леса, тундры и горные ландшафты.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b1-9116-cd4179d41998" class="bulleted-list"><li style="list-style-type:disc">Область является важным местом для перелетных птиц и домом для редких видов, таких как снежный барс и черный гриф.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81c8-a752-f7cba4118892" class="image"><a href="image%204.png"><img style="width:384px" src="image%204.png"/></a></figure></div></li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8160-b827-eba95b3243d1"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81fb-b753-f628687173a2" class="numbered-list" start="8"><li><strong><span style="border-bottom:0.05em solid">Остров Врангеля (ЧАО)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81be-8006-dd6ffc55d5bb" class="bulleted-list"><li style="list-style-type:disc">Находится в Северном Ледовитом океане, включает сам остров Врангеля и соседний остров Геральд</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-818b-a6a9-dbf0eccca659" class="bulleted-list"><li style="list-style-type:disc">Уникален как место обитания огромной популяции белых медведей.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81a8-b9d2-c8f69f8c7f82" class="bulleted-list"><li style="list-style-type:disc">Здесь найдены археологические свидетельства о существовании мамонтов, которые обитали на острове около 4000 лет назад.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8113-b290-e83efff73fe3"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8115-aa9c-dc42e1527b3a" class="numbered-list" start="9"><li><strong><span style="border-bottom:0.05em solid">Плато Путорана (Красноярский край)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81fb-b5a4-d0376b989269" class="bulleted-list"><li style="list-style-type:disc">Одно из крупнейших базальтовых плато в мире (наряду с плоскогорьем Декан в Индии)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8126-b8f8-f6a5b529aa88" class="bulleted-list"><li style="list-style-type:disc">Образование плато связывают с Сибирскими траппами - масштабным излиянием магмы на поверхность Земли. Они, в свою очередь, считаются наиболее вероятной причиной массового пермского вымирания.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-81ac-a80e-d9b2279452f6"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8102-91db-eac608ef7720" class="numbered-list" start="10"><li><strong><span style="border-bottom:0.05em solid">Ленские столбы (Якутия)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81e1-8956-cb9c62028604" class="bulleted-list"><li style="list-style-type:disc">Уникальный геологический объект на берегу реки Лена в Якутии, представляющий собой грандиозные вертикальные скалы, высота которых достигает 100 метров</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810c-9e30-fe019245882c" class="bulleted-list"><li style="list-style-type:disc">Район богат ископаемыми останками древних животных, например мамонтов.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81ac-a38c-e7a7cf82f370" class="image"><a href="image%205.png"><img style="width:432px" src="image%205.png"/></a></figure></div></li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8102-9a24-ccbfa4814582"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8194-8be8-d0c8be40631f" class="numbered-list" start="11"><li><strong><span style="border-bottom:0.05em solid">Ландшафты Даурии (Забайкальский край, совместно с Монголией)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c2-a811-d24c08ed6165" class="bulleted-list"><li style="list-style-type:disc">Расположены в степной зоне Забайкалья и Монголии, представляют собой уникальную экосистему, где сочетаются степи, лесостепи и водно-болотные угодья.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-817f-a717-e941a407a151" class="bulleted-list"><li style="list-style-type:disc">Район является важным местом для ежегодной миграции птиц.</li></ul></div></li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8197-8ba9-c5645280b21c" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-8154-b3f8-c71211cd5bb1" class="">Объекты культурного наследия ЮНЕСКО в РФ</h2></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81b0-b7f3-d2ff21ac4e4f" class="numbered-list" start="1"><li><strong><span style="border-bottom:0.05em solid">Московский Кремль и Красная площадь</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-818c-b480-d62be5834625" class="bulleted-list"><li style="list-style-type:disc">Древнейшая часть Москвы, основан в XII веке. Современные стены и башни возведены в конце XV века итальянскими архитекторами.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8169-beb2-dcd660e22ebc" class="bulleted-list"><li style="list-style-type:disc">Включает уникальные памятники архитектуры, такие как Успенский собор (место коронации русских царей), Архангельский собор (усыпальница московских великих князей) и Грановитую палату.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8155-95b2-f8b9a1aacdf5" class="bulleted-list"><li style="list-style-type:disc">Здесь расположены знаменитые Царь-колокол и Царь-пушка, символы русской военной мощи.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81d7-aa2b-d83178a03c33" class="bulleted-list"><li style="list-style-type:disc">Красная площадь известна такими объектами, как Собор Василия Блаженного (построен в честь победы над Казанским ханством) и мавзолей Ленина.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8115-b80c-f55428ace889" class="bulleted-list"><li style="list-style-type:disc">Под охраной ЮНЕСКО с 1990 года.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-815b-b272-c847f6a8f4e7"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81c0-8503-f0a306fdd244" class="numbered-list" start="2"><li><strong><span style="border-bottom:0.05em solid">Исторический центр Санкт-Петербурга</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8147-9534-fb7fdb4f2ae3" class="bulleted-list"><li style="list-style-type:disc">Включает более 30 архитектурных ансамблей, в том числе Зимний дворец, Адмиралтейство, Смольный собор, Петропавловскую крепость и Мариинский дворец.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-818c-8e95-e50c69d75230" class="bulleted-list"><li style="list-style-type:disc">Внесен в список ЮНЕСКО в 1990 году за сохранение единства городской среды.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8132-a907-c9b062185476"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81b3-b5a9-f8dfdbbe548a" class="numbered-list" start="3"><li><strong><span style="border-bottom:0.05em solid">Исторические памятники Великого Новгорода и окрестностей</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c0-b12e-ec1b2e3f0f6a" class="bulleted-list"><li style="list-style-type:disc">Великий Новгород — один из древнейших городов России, впервые упомянут в летописях в 859 году.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8161-b5e6-c310500f4b79" class="bulleted-list"><li style="list-style-type:disc">Софийский собор XI века, старейший каменный храм на территории России, знаменит уникальными фресками и бронзовыми дверями.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8181-8807-ebda8f38d39f" class="bulleted-list"><li style="list-style-type:disc">В окрестностях города находятся памятники древнерусской архитектуры, например церковь Спаса на Нередице.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8161-9bef-e7300d483d42" class="image"><a href="image%206.png"><img style="width:480px" src="image%206.png"/></a></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-81e7-81b6-f16f80bf73a9"/></div></li></ul></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81b7-a473-f36a545cc728" class="numbered-list" start="4"><li><strong><span style="border-bottom:0.05em solid">Кижский погост (Карелия)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-812e-b25f-eeea8945acfa" class="bulleted-list"><li style="list-style-type:disc">Уникальный пример русского деревянного зодчества</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ad-b7ea-cb52cbfab350" class="bulleted-list"><li style="list-style-type:disc">Сооружения на территории погоста (храмы и колокольня) построены без единого гвоздя (якобы)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8111-beb1-cf46ac357d6e" class="bulleted-list"><li style="list-style-type:disc">Преображенская церковь известна своим иконостасом, состоящим из 102 икон.</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8173-a93a-c1d0a732f19e" class="image"><a href="image%207.png"><img style="width:528px" src="image%207.png"/></a></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8188-83d3-e7c3b2831935"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8122-8251-d5c90c9e4c86" class="numbered-list" start="5"><li><strong><span style="border-bottom:0.05em solid">Историко-культурный комплекс Соловецких островов (Архангельская обл.)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8195-905b-d2aa11ababe4" class="bulleted-list"><li style="list-style-type:disc">Соловецкий монастырь основан в XV веке и служил важным духовным и культурным центром Руси.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f9-a4fd-e5e5b39e4909" class="bulleted-list"><li style="list-style-type:disc">В XVIII–XIX веках здесь была организована тюрьма, а в советское время — знаменитый Соловецкий лагерь особого назначения (СЛОН).</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8182-9a42-d141878e89b0" class="bulleted-list"><li style="list-style-type:disc">Уникальная система каналов и водоемов, созданная монахами, используется до сих пор.</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-811f-976c-d5de788c0ecd" class="image"><a href="image%208.png"><img style="width:480px" src="image%208.png"/></a></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8123-a647-ff100beb5450"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8193-bd92-fd7c19402f74" class="numbered-list" start="6"><li><strong><span style="border-bottom:0.05em solid">Белокаменные памятники Владимира и Суздаля</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8103-b303-faad376bf245" class="bulleted-list"><li style="list-style-type:disc">Дмитриевский собор во Владимире известен белокаменной резьбой с изображениями святых и мифологических существ.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8188-8c04-c6e768d408ec" class="bulleted-list"><li style="list-style-type:disc">Успенский собор, построенный в XII веке, стал образцом для строительства храмов по всей Руси.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f9-889c-c97c3e067280" class="bulleted-list"><li style="list-style-type:disc">Эти памятники иллюстрируют расцвет древнерусской культуры в период раздробленности.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81a6-8810-f1a0cc54c9df" class="image"><a href="image%209.png"><img style="width:432px" src="image%209.png"/></a><figcaption>Церковь Покрова на Нерли (1165 год постройки) - один из самых известных памятников древнерусского зодчества.</figcaption></figure></div></li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-819f-aa3a-f42d1a5d69d0"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-814f-9aab-e5a112a0e86e" class="numbered-list" start="7"><li><strong><span style="border-bottom:0.05em solid">Троице-Сергиева Лавра (Московская обл.)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-819e-b7db-c5d4032c380b" class="bulleted-list"><li style="list-style-type:disc">Основана в XIV веке Сергием Радонежским, одним из самых почитаемых святых Русской православной церкви (сейчас здесь хранятся его мощи).</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8196-b69e-c04e69023386" class="bulleted-list"><li style="list-style-type:disc">На территории монастыря находятся Троицкий собор, Успенский собор и Царские чертоги.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8185-b4d0-d8a1b2263214" class="bulleted-list"><li style="list-style-type:disc">Лавра стала духовным центром России и сыграла важную роль в объединении русских земель.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8183-956d-cfec9eb1ac6c" class="image"><a href="image%2010.png"><img style="width:528px" src="image%2010.png"/></a></figure></div></li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8165-8bd3-e699472d59df"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81a2-bd1f-dec1c45c99b5" class="numbered-list" start="8"><li><strong><span style="border-bottom:0.05em solid">Церковь Вознесения в Коломенском (Москва)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8147-983a-fbca9555226a" class="bulleted-list"><li style="list-style-type:disc">Построена в 1532 году по указу Василия III в честь рождения Ивана Грозного.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-814e-9aac-fbfec3d3196f" class="bulleted-list"><li style="list-style-type:disc">Один из первых каменных шатровых храмов в России, который стал образцом для других церквей.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8144-8b8a-e321e8c54c90" class="image"><a href="image%2011.png"><img style="width:288px" src="image%2011.png"/></a></figure></div></li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-81fb-8a3b-fc8528fbf44e"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81cb-8696-ce91a4d9f921" class="numbered-list" start="9"><li><strong><span style="border-bottom:0.05em solid">Казанский кремль</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8137-a27c-da68428d5ac8" class="bulleted-list"><li style="list-style-type:disc">Построен в XVI веке по указу Ивана Грозного на месте старой татарской крепости после завоевания Казанского ханства.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8152-883f-d0899734c07d" class="bulleted-list"><li style="list-style-type:disc">Кремль представляет уникальное сочетание татарской и русской архитектурных традиций.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-818c-aead-f7b05d11e075" class="bulleted-list"><li style="list-style-type:disc">Башня Сююмбике — легендарный памятник архитектуры, символ Казани. С ней связано множество преданий.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-812e-8e9f-e081a7436f47" class="bulleted-list"><li style="list-style-type:disc">Мечеть Кул-Шариф, построенная в 2005 году — символ возрождения татарской культуры</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8144-be9c-e218ec2784e7" class="bulleted-list"><li style="list-style-type:disc">Благовещенский собор, старейший православный храм Казани</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81aa-8b06-c04813f3a837" class="image"><a href="image%2012.png"><img style="width:528px" src="image%2012.png"/></a></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-816b-a0df-cdbd3fd42f6e"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-818f-9727-dc8c45fd21dd" class="numbered-list" start="10"><li><strong><span style="border-bottom:0.05em solid">Ферапонтов монастырь (Вологодская обл.)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8127-8dbd-ff781287ae09" class="bulleted-list"><li style="list-style-type:disc">Основан в XV веке Ферапонтом Белозерским, учеником Кирилла Белозерского.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-813e-ba59-c20f471a3106" class="bulleted-list"><li style="list-style-type:disc">Главная достопримечательность — собор Рождества Богородицы с сохранившимися фресками Дионисия, великого русского иконописца. Эти фрески являются единственным полностью сохранившимся ансамблем росписей Дионисия.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-81cc-9d99-efc062a70a47"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-815e-9b01-da70aef9e315" class="numbered-list" start="11"><li><strong><span style="border-bottom:0.05em solid">Куршская коса (Калининградская обл., совместно с Литвой)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8168-ad2b-f27d4bc019c4" class="bulleted-list"><li style="list-style-type:disc">Протяжённость косы составляет 98 км, ширина — от 400 метров до 4 км.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8123-8edc-e8b80f78daca" class="bulleted-list"><li style="list-style-type:disc">Коса - уникальный природный объект с системой дюн, высота которых достигает 68 метров (дюна Эфа).</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ae-bdfd-eebe20a1631a" class="bulleted-list"><li style="list-style-type:disc">При этом, обращаю ваше внимание, что коса внесена в список ЮНЕСКО именно по культурным признакам - как уникальный культурный ландшафт. Всё благодаря масштабным работам по укреплению и облесению дюн, начатых в XIX веке и ведущихся по сей день.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81d1-9254-cb67a866e5d9" class="image"><a href="image%2013.png"><img style="width:480px" src="image%2013.png"/></a></figure></div></li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8145-9bc8-f760d685daba"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-815f-81f1-f18de1f5f7a2" class="numbered-list" start="12"><li><strong><span style="border-bottom:0.05em solid">Цитадель, старый город и крепостные сооружения Дербента (Дагестан)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ba-9ae3-f3e48f1cde74" class="bulleted-list"><li style="list-style-type:disc">Дербент - старейший город России. Ему более 5 тысяч лет.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ef-a328-f76c1e063f5e" class="bulleted-list"><li style="list-style-type:disc">Крепость Нарын-Кала, построенная в VI веке, служила в Персидской империи защитой от кочевников.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8166-927f-ccbb395bd219" class="bulleted-list"><li style="list-style-type:disc">Старый город сохраняет уникальную структуру с узкими улочками, мечетями и аутентичной застройкой.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-812f-ac31-dc18911d96e9" class="bulleted-list"><li style="list-style-type:disc">Дербент был важным центром шелкового пути и культурным мостом между Западом и Востоком.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8163-bd1d-d4c053b859cd"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8158-9ba4-e4e937aec7c1" class="numbered-list" start="13"><li><strong><span style="border-bottom:0.05em solid">Новодевичий монастырь (Москва)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-818b-a739-da8dfacf491c" class="bulleted-list"><li style="list-style-type:disc">Основан в 1524 году Василием III в честь взятия Смоленска.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810b-aff0-c3dc30ab8530" class="bulleted-list"><li style="list-style-type:disc">Пример московского барокко.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8105-b23f-da5c56364a4b" class="bulleted-list"><li style="list-style-type:disc">Исторически монастырь служил местом ссылки женщин из знатных семей, включая сестру Петра Великого Софью.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8195-aa5d-f2415b4a7398" class="bulleted-list"><li style="list-style-type:disc">Архитектурный ансамбль включает в себя 14 зданий и великолепную колокольню высотой 72 метра.</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-817d-8bdc-f8cccb9a0b28" class="image"><a href="image%2014.png"><img style="width:480px" src="image%2014.png"/></a></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-81ff-876f-e42af2a4d32c"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8164-8a59-f97dc523d3d9" class="numbered-list" start="14"><li><strong><span style="border-bottom:0.05em solid">Исторический центр Ярославля</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8162-8cd4-e96e74667f39" class="bulleted-list"><li style="list-style-type:disc">Город основан в XI веке князем Ярославом Мудрым</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-813d-bd75-d2caa6443b1c" class="bulleted-list"><li style="list-style-type:disc">Центр города является ярким примером градостроительства эпохи классицизма XVIII века</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8140-b707-df1ca06c1d49" class="bulleted-list"><li style="list-style-type:disc">Столица “Золотого кольца России”.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8179-a067-c32cafc9b04c"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8170-ae5f-e473d209c2d7" class="numbered-list" start="15"><li><strong><span style="border-bottom:0.05em solid">Геодезическая дуга Струве (трансграничный, 10 государств)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8148-879e-f346b537871a" class="bulleted-list"><li style="list-style-type:disc">Сеть триангуляционных пунктов длиной около 2820 км, созданная в XIX веке для определения точных размеров Земли. Протянулась от Молдавии до севера Норвегии</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81e2-a97c-e089d066f37e" class="bulleted-list"><li style="list-style-type:disc">В России расположены 2 пункта дуги, оба на о. Гогланд в Финском заливе.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81d4-aa63-f9fc56f4b486" class="bulleted-list"><li style="list-style-type:disc">Всего было установлено 265 триангуляционных пунктов на территории 10 современных государств.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-81ba-92ec-dbc98bdc344a"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81b4-8640-d11183aeb786" class="numbered-list" start="16"><li><strong><span style="border-bottom:0.05em solid">Булгарский Историко-археологический комплекс (Татарстан)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8138-8411-ca22684b976b" class="bulleted-list"><li style="list-style-type:disc">Столица Волжской Булгарии</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-814a-a5b7-d6dfc4b14d5d" class="bulleted-list"><li style="list-style-type:disc">В 922 году здесь была официально принята исламская вера, что отмечается ежегодным праздником.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-811d-9cdc-d40112b94306"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8110-8396-de35b6da55a5" class="numbered-list" start="17"><li><strong><span style="border-bottom:0.05em solid">Остров-град Свияжск (Татарстан)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8191-bc3e-d7abbeed1461" class="bulleted-list"><li style="list-style-type:disc">Основан в 1551 году как крепость для осады Казани, построен всего за 4 недели.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8133-b9a6-e3e4bbf1d8a4" class="bulleted-list"><li style="list-style-type:disc">Исторический и культурный центр с богатой историей: от военного форпоста до духовного центра.</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8131-963e-d23b0faa2778" class="image"><a href="image%2015.png"><img style="width:432px" src="image%2015.png"/></a></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-81b9-8f49-db8760e2f73a"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81e9-adaf-e9109d6ae560" class="numbered-list" start="18"><li><strong><span style="border-bottom:0.05em solid">Храмы Псковской архитектурной школы </span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81dc-911f-f620183e28a1" class="bulleted-list"><li style="list-style-type:disc">Объект включает 10 уникальных церквей и монастырей, построенных в период XIV–XVI веков.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81d9-8194-fc57b92713d0" class="bulleted-list"><li style="list-style-type:disc">Храмы отличаются уникальным архитектурным стилем, которому свойственна лёгкость и гармоничность.</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81a1-8315-d7ed8c99cf81" class="image"><a href="image%2016.png"><img style="width:432px" src="image%2016.png"/></a></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-814a-afd2-c36df8eeb269"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8189-9cb3-c014076f1161" class="numbered-list" start="19"><li><strong><span style="border-bottom:0.05em solid">Петроглифы Онежского озера и Белого моря (Карелия)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8172-aa72-f1c407f5ef70" class="bulleted-list"><li style="list-style-type:disc">Каменные рисунки, созданные древними племенами около 6000–7000 лет назад.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81cf-94ed-d5adeaa3cd4c" class="bulleted-list"><li style="list-style-type:disc">Петроглифы служат уникальным источником знаний о культуре и мировоззрении древних людей.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-816e-a36d-e6329974aea4" class="bulleted-list"><li style="list-style-type:disc">Внесены в список ЮНЕСКО в 2021 году.</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8190-9b89-f39f252c6fe6" class="image"><a href="image%2017.png"><img style="width:384px" src="image%2017.png"/></a></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8158-a97d-dd77c7b4b416"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81a3-8a46-d98f0ca323f7" class="numbered-list" start="20"><li><strong><span style="border-bottom:0.05em solid">Астрономические обсерватории КФУ (Татарстан)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8146-ae28-fe2469cd6c7e" class="bulleted-list"><li style="list-style-type:disc">Обсерватория КФУ (основана в 1837 году) и обсерватория имени Энгельгардта XIX века.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-818e-8cde-f97301d6b866" class="bulleted-list"><li style="list-style-type:disc">Здесь расположен старейший телескоп в России</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81bb-a8f8-c87097263c76" class="bulleted-list"><li style="list-style-type:disc">Объект включен в список ЮНЕСКО в 2023 году.</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8113-9ee3-fc75c8c404e1"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-819d-bd2c-cda906624db7" class="numbered-list" start="21"><li><strong><span style="border-bottom:0.05em solid">Культурный ландшафт Кенозерья (Архангельская обл.)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-811e-a944-fb9032f66941" class="bulleted-list"><li style="list-style-type:disc">Кенозерский нац.парк изначально создан с необычной целью — для охраны исконного русского жизненного уклада, культуры и традиций</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8192-ab54-e2ad54c4b68d" class="bulleted-list"><li style="list-style-type:disc">Включает более 30 памятников народного зодчества.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8144-b189-cf38773b1aad" class="bulleted-list"><li style="list-style-type:disc">Объект включен в список ЮНЕСКО в 2024 году</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81c6-8fe2-e90cb2f69cc4" class="image"><a href="image%2018.png"><img style="width:480px" src="image%2018.png"/></a><figcaption>Пейзажи Кенозерья</figcaption></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-81d3-b90a-c5c47355a971"/></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8152-900a-ff679a164c77" class="numbered-list" start="22"><li><strong><span style="border-bottom:0.05em solid">Херсонес Таврический (Крым)</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8154-830d-f926b10dc584" class="bulleted-list"><li style="list-style-type:disc">Город основан древними греками в V веке до н. э., был важным торговым и культурным центром.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c1-828b-f7460bc16524" class="bulleted-list"><li style="list-style-type:disc">Именно здесь, по легенде, крестился князь Владимир</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-817a-abb2-db3b50a9dd83" class="image"><a href="image%2019.png"><img style="width:432px" src="image%2019.png"/></a></figure></div></li></ol></div></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
